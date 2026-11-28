@@ -1,13 +1,13 @@
 import React from 'react';
-import { 
-  FaFacebookF, 
-  FaTwitter, 
-  FaLinkedinIn, 
-  FaYoutube, 
-  FaMapMarkerAlt, 
-  FaPhoneAlt, 
+import {
+  FaFacebookF,
+  FaTwitter,
+  FaLinkedinIn,
+  FaYoutube,
+  FaMapMarkerAlt,
+  FaPhoneAlt,
   FaEnvelope,
-  FaBolt 
+  FaBolt
 } from 'react-icons/fa';
 
 const Footer = () => {
@@ -35,16 +35,16 @@ const Footer = () => {
     <footer className="footer-bg text-white pt-16 pb-8 font-sans">
       <style>{customStyles}</style>
       <div className="container mx-auto px-6 lg:px-12">
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
-          
+
           {/* Column 1: Brand & Bio */}
           <div className="space-y-4">
             <div className="flex items-center">
               <img src="./hydropower-favicon.png" alt="Hydropower Energy" className="h-20 w-auto" />
             </div>
             <p className="text-slate-400 leading-relaxed text-sm">
-              Demo Energy Development Ltd. is committed to sustainable energy development, 
+              Demo Energy Development Ltd. is committed to sustainable energy development,
               utilizing Nepal's water resources to provide affordable and eco-friendly power.
             </p>
             <div className="flex gap-3">
@@ -107,8 +107,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800/60 flex flex-col md:flex-row justify-center items-center gap-4 text-slate-500 text-[11px] uppercase tracking-wider">
-          <p>© {currentYear} Demo Energy Development Ltd. All Rights Reserved. Powered by <a href="https://www.unifiedsolutions.com.np" target="_blank">Unified Solutions</a></p>
-          
+          <p>© {currentYear} Demo Energy Development Ltd. All Rights Reserved. Powered by Tilak Gubhaju</p>
         </div>
       </div>
     </footer>
